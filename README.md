@@ -1,4 +1,4 @@
-# Drakengard Overhaul – Version 4
+# Drakengard Overhaul – Version 5
 
 Game: Drakengard (NTSC-U)
 
@@ -11,6 +11,7 @@ PCSXS2 cheat that overhauls menus, UI, combat, camera, movement, and controls.
 
 # Features
 
+-Ally abilities
 -Sprint and super sprint
 -Auto-attack
 -R3 lock-on
