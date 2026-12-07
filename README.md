@@ -45,7 +45,7 @@ L2: Block (can counterattack with R1 and R2 after blocking non-projectile attack
 
 L3: Sprint (over 5 seconds of sprinting, speed increases to max speed. Additional L3 presses during sprint activates temporary sprint-bursts)
 
-R1: Spell, Dump vertical-chop, Double jump heavy vertical-chop, Buffer on ground for ground vertical-chop
+R1: Spell, Jump vertical-chop, Double jump heavy vertical-chop, Buffer on ground for ground vertical-chop
 
 R2: Attack (hold to automatically perform attack combo.), Jump slice chain
 
