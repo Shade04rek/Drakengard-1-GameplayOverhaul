@@ -85,6 +85,8 @@ D-Left: Caim Berserk mode
 
 While in Berserk: Stickdown+L2+cross: Caim's DoD2 Boss spell
 
+
+
 ................................
 Ground Stage - Angelus
 ................................
@@ -121,6 +123,8 @@ D-Up: Unmount Angelus
 
 D-Down: Toggle Enemy HP Bar
 
+
+
 ..........FREE-MODE.............
 
 Left Stick: Move Forward/Back/Left/Right
@@ -154,6 +158,7 @@ Select: Map/Status
 D-Up: Unmount Angelus
 
 D-Down: Toggle Enemy HP Bar
+
 
 
 ................................
