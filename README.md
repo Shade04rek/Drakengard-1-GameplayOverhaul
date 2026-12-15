@@ -91,6 +91,8 @@ While in Berserk: Stickdown+L2+cross: Caim's DoD2 Boss spell
 Ground Stage - Angelus
 ................................
 
+
+
 ..........FAST-MODE.............
 
 Right-stick-down during Fast-flight Mode: Bombing camera
