@@ -90,6 +90,7 @@ Ground Stage - Angelus
 ................................
 
 ..........FAST-MODE.............
+
 Right-stick-down during Fast-flight Mode: Bombing camera
 
 Cross: Lock-height while held
@@ -121,6 +122,7 @@ D-Up: Unmount Angelus
 D-Down: Toggle Enemy HP Bar
 
 ..........FREE-MODE.............
+
 Left Stick: Move Forward/Back/Left/Right
 
 Right Stick: Aim/Steer
@@ -157,6 +159,7 @@ D-Down: Toggle Enemy HP Bar
 ................................
 Aerial Stage - Angelus
 ................................
+
 Cross: Auto-aim targeted enemy, but only while held during "Drift".
 
 Triangle: Turn Around
