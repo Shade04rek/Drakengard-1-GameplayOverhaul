@@ -12,19 +12,33 @@ PCSXS2 cheat that overhauls menus, UI, combat, camera, movement, and controls.
 # Features
 
 Hard difficulty setting
+
 DoD2 uppercut attack
+
 Caim DoD2 berserk mode
+
 Minor enemy juggle physics
+
 New ally abilities
+
 Sprint
+
 Auto-attack
+
 R3 lock-on
+
 Ground and aerial Angelus rework
+
 Air dash, double-jump, and slash-jump chains
+
 Block projectiles, block counter attack
+
 Faster animations
+
 Quick menu, 360 camera, widescreen HUD , FOV
+
 Farther render distance on aerial stages
+
 Increased enemy spawn radius and aggro distance
 
 
@@ -35,21 +49,37 @@ Increased enemy spawn radius and aggro distance
 Ground Stage - Caim
 ................................
 Cross: Jump, Double Jump (don't attempt to jump oob, for combat only)
+
 L2+Cross: Special jump (high jump for aerial combos)
+
 Triangle: Weapon Select
+
 Square: Dodge Left (hold any direction to dodge any direction. only neutral dodges left)
+
 Circle: Dodge Right (hold any direction to dodge any direction. only neutral dodges right)
+
 L1: spell
+
 L2: Block (can counterattack with R1 and R2 after blocking non-projectile attack), hold while attacking for manual-held enemy tareting
+
 L3: Sprint (over 5 seconds of sprinting, speed increases to max speed. Additional L3 presses during sprint activates temporary sprint-bursts)
+
 R1: Uppercut, Jump vertical-chop, Double jump heavy vertical-chop, Buffer on ground for ground vertical-chop (Hold while landing to chain to uppercut)
+
 R2: Attack (hold to automatically perform attack combo), Jump slice chain
+
 R3: Enemy lock-on toggle
+
 Start: Pause
+
 Select: Map/Status
+
 D-Up: Summon Angelus
+
 D-Down: Toggle Enemy HP Bar
+
 D-Right: Summon Ally
+
 D-Left: Caim Berserk mode
 
 While in Berserk: Stickdown+L2+cross: Caim's DoD2 Boss spell
@@ -60,77 +90,100 @@ Ground Stage - Angelus
 
 ..........FAST-MODE.............
 Right-stick-down during Fast-flight Mode: Bombing camera
+
 Cross: Lock-height while held
+
 Triangle: Turn-Around
+
 Square: Dodge Left
+
 Circle: Dodge Right
+
 L1: Spell
+
 L2: Boost
+
 L3: Drift
+
 R1: N/A
+
 R2: Attack
+
 R3: Toggle Flight Mode
+
 Start: Pause
+
 Select: Map/Status
+
 D-Up: Unmount Angelus
+
 D-Down: Toggle Enemy HP Bar
 
 ..........FREE-MODE.............
 Left Stick: Move Forward/Back/Left/Right
+
 Right Stick: Aim/Steer
+
 Cross: Brake
+
 Triangle: Turn-Around
+
 Square: Dodge Left
+
 Circle: Dodge Right
+
 L1: Lift
+
 L2: Boost
+
 L3: Dodge Left/Right
+
 R1: Spell
+
 R2: Attack
+
 R3: Toggle Flight Mode
+
 Start: Pause
+
 Select: Map/Status
+
 D-Up: Unmount Angelus
+
 D-Down: Toggle Enemy HP Bar
+
 
 ................................
 Aerial Stage - Angelus
 ................................
 Cross: Auto-aim targeted enemy, but only while held during "Drift".
+
 Triangle: Turn Around
+
 Square: Dodge Left
+
 Circle: Dodge Right
+
 L1: N/A
+
 L2: Boost
+
 L3: Drift (extended drift happens automatically after drift ends, *see notes below* )
+
 R1: Spell
+
 R2: Attack
+
 R3: Target Enemy
+
 Start: Pause
+
 Select: Map/Status
+
 D-Up: toggle movement mode
+
 D-Down: Toggle Enemy HP Bar
 
-
-
-................................
-Aerial Stage - Angelus
-................................
-
-Cross: Auto-aim targeted enemy, but only while held during "Drift".
-
-Triangle: Turn Around
-Square: Dodge Left 
-Circle: Dodge Right
-L1: N/A
-L2: Boost
-L3: Drift
-R1: Spell
-R2: Attack
-R3: Target Enemy
-Start: Pause
-Select: Map/Status
-D-Left: Toggle Enemy HP Bar
 
 
 ### Notes
