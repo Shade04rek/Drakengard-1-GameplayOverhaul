@@ -48,6 +48,7 @@ Increased enemy spawn radius and aggro distance
 ................................
 Ground Stage - Caim
 ................................
+
 Cross: Jump, Double Jump (don't attempt to jump oob, for combat only)
 
 L2+Cross: Special jump (high jump for aerial combos)
