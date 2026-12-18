@@ -1,13 +1,15 @@
-# Drakengard Overhaul – Version 6
+# Drakengard Overhaul – Version 6.1
 
 Game: Drakengard (NTSC-U)
 
 File: SLUS-20732_9679D44C.pnach
 
-Copy the .pnach file into PCSX2\cheats\ or PCSX2\patches\.
+Copy the .pnach file into PCSX2\patches\.
 
 
 PCSXS2 cheat that overhauls menus, UI, combat, camera, movement, and controls.
+
+*Version 6.1 is now 4:3 as the standard, and separates 16:9 widescreen patch. Enable it in patches*
 
 # Features
 
