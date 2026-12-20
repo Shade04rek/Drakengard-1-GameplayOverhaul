@@ -1,4 +1,4 @@
-# Drakengard Overhaul – Version 6.1
+# Drakengard Overhaul – Version 6.2
 
 Game: Drakengard (NTSC-U)
 
