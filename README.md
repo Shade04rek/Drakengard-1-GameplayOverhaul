@@ -199,7 +199,7 @@ D-Down: Toggle Enemy HP Bar
 
 
 
-### Notes
+# Notes
 
 ---Control Mapping: These are default controls since some mappings cannot be tied to in-game mapping system, such as d-pad buttons, though some face buttons and R1,R2,L1,L2 may be safely remapped. The safest way to remap though is controls setting in PCSX2.
 
