@@ -9,7 +9,7 @@ Copy the .pnach file into PCSX2\patches\.
 
 PCSXS2 cheat that overhauls menus, UI, combat, camera, movement, and controls.
 
-*As of Version 6.1, 4:3 is standard, and separates 16:9 widescreen patch. Enable it in patches*
+*As of version 6.1, 4:3 is standard, and separates 16:9 widescreen patch. Enable it in patches*
 
 # Features
 
