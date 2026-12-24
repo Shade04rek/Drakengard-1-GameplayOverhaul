@@ -218,7 +218,9 @@ D-Down: Toggle Enemy HP Bar
 ---Start from a full boot (not a save state made before the pnach was applied) – the mod hooks code and memory that are set up at boot.
 
 
-***Notice***
+***Notice:***
+
+
 If your controls do not feel right and certain buttons don't work, you might be set to vanilla in-game mapping.
 The mod sets them for you normally, but if somehow they don't, you can remap them in options again to how the mod normally sets them.
 Keep these button mappings in-game and change them through pcsx2 if you want them different. That is the safe and consistent way to remap since these are what this was developed on.
