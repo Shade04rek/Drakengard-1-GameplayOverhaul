@@ -1,4 +1,4 @@
-# Drakengard Overhaul – Version 6.2
+# Drakengard Overhaul – Version 6.3
 
 Game: Drakengard (NTSC-U)
 
@@ -218,10 +218,47 @@ D-Down: Toggle Enemy HP Bar
 ---Start from a full boot (not a save state made before the pnach was applied) – the mod hooks code and memory that are set up at boot.
 
 
-***Notes on this mod's Limits***
-There are some things that I could not solve. Pre-mission menus where allies and weapons are selected, these menus are low quality and modding them breaks it's visuals easily, or attempts to modify them simply didn't work. The best I could do was keep widescreen, and fix enough broken text and textures to make it serviceable, even if it looks low quality. The menus in general were more of a pain to modify through memory editing than nearly anything else, surprisingly.
+***Notice***
+If your controls do not feel right and certain buttons don't work, you might be set to vanilla in-game mapping.
+The mod sets them for you normally, but if somehow they don't, you can remap them in options again to how the mod normally sets them.
+Keep these button mappings in-game and change them through pcsx2 if you want them different. That is the safe and consistent way to remap since these are what this was developed on.
 
-Another small bug is aerial stage enemies possibly flickering. This might be attributed to PCSX2 emulation, but I assume it could be fixed anyway. It is small enough of a bug that it's hard to replicate and find a lead into. I also tried to fix this very early into building this mod and I still couldn't solve it. This might be the only gameplay bug I have encountered and couldn't fix, but again it is more rare anyway.
+Make sure in-game mapping is set to these and save: 
+
+"standard attack"- R2 
+
+"Pause"- start 
+
+"View map" - select 
+
+"View enemy health" - L3 
+
+"Roll right"- circle 
+
+"Roll left" - square 
+
+"Change weapon" - triangle 
+
+"Mount/dismount dragon"- R3 
+
+"Magic attack"- R1 
+
+"Switch to ally"- L1 
+
+"Block" - L2 
+
+"Jump"- cross
+
+"Accelerate"- L2
+
+"Magic Attack"- R1
+
+"Shift Aerial Camera"- Unassigned
+
+"Face Target"- Unassigned
+
+"Switch Target:- Unassigned
+
 
 
 ### Tested configuration
