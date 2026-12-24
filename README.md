@@ -218,6 +218,16 @@ D-Down: Toggle Enemy HP Bar
 ---Start from a full boot (not a save state made before the pnach was applied) – the mod hooks code and memory that are set up at boot.
 
 
+
+# Tested configuration
+
+- CPU: Intel Core i7-13620H (10 cores / 16 threads), 32 GB RAM
+- GPU: NVIDIA GeForce RTX 4060 Laptop GPU
+- PCSX2: Vulkan renderer, 3x internal resolution, 16x anisotropic, mipmaps on, VSync on, FXAA on
+- The mod's render distance and per-frame work are light; the settings above are not a minimum, they are what it was developed on.
+
+
+
 ***Notice:***
 
 
@@ -260,12 +270,3 @@ Make sure in-game mapping is set to these and save:
 "Face Target"- Unassigned
 
 "Switch Target:- Unassigned
-
-
-
-### Tested configuration
-
-- CPU: Intel Core i7-13620H (10 cores / 16 threads), 32 GB RAM
-- GPU: NVIDIA GeForce RTX 4060 Laptop GPU
-- PCSX2: Vulkan renderer, 3x internal resolution, 16x anisotropic, mipmaps on, VSync on, FXAA on
-- The mod's render distance and per-frame work are light; the settings above are not a minimum, they are what it was developed on.
