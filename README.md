@@ -2,13 +2,12 @@
 
 Game: Drakengard (NTSC-U/PAL)
 
-NTSC-U: SLUS-20732_9679D44C.pnach
-
-PAL: SLES-52322_79585776.pnach
+NTSC-U: SLUS-20732_9679D44C.pnach, PAL: SLES-52322_79585776.pnach
 
 Place the .pnach file into PCSX2\patches\. 
 
-Standalone cheats version is added. This .pnach goes into PCSX2\cheats.
+Standalone cheats version is now added. This .pnach goes into PCSX2\cheats.
+
 
 
 PCSXS2 cheat that overhauls menus, UI, combat, camera, movement, and controls.
