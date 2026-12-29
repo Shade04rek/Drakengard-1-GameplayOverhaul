@@ -10,6 +10,8 @@ Standalone cheats version is now added. This .pnach goes into PCSX2\cheats.
 
 *As of version 6.1, 4:3 is standard, and separates 16:9 widescreen patch. Enable it in patches*
 
+Video Control Guide: https://www.youtube.com/watch?v=HfdYWHqqkPg
+
 # Features
 
 Hard difficulty setting
